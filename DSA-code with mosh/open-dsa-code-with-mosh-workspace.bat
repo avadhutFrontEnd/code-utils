@@ -1,5 +1,7 @@
 @echo off
 cd /d "%~dp0"
+REM DSA Code with Mosh: delegates to open-dsa-code-with-mosh-workspace.ps1
+REM Opens topic video/subtitles folders, Cursor notes, Obsidian, Monosnap, Chrome (https://claude.ai/new, Profile 4).
 REM Usage: double-click (prompts), or: open-dsa-code-with-mosh-workspace.bat 2
 REM Or full param: open-dsa-code-with-mosh-workspace.bat -Topic 3
 if "%~1"=="" (

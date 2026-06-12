@@ -1,4 +1,6 @@
-# Opens DSA (Code with Mosh) course folders in Explorer, then Cursor (notes), Obsidian, and Monosnap.
+# Opens DSA (Code with Mosh) course folders in Explorer, then Cursor (notes), Obsidian, Monosnap,
+# and Chrome (Claude new chat) in Profile 4 - same Chrome launch as Java-code with mosh\java\JavaCourseCWM.ps1
+# (only --profile-directory; no --user-data-dir). Git/HTML_CSS navigation scripts use user-data-dir; most Mosh course openers do not.
 # Prompt: Topic 1, 2, or 3 - maps to video + subtitles folders below.
 # Optional: -Topic 1|2|3 (non-interactive; for scripts and tests).
 
@@ -31,6 +33,23 @@ $cursorNotesPath = "C:\Users\Avadhut\Desktop\OfficeDataGDriveSync\Obsidean\Avadh
 $cursorExe = "$env:LOCALAPPDATA\Programs\cursor\Cursor.exe"
 $obsidianPath = "$env:LOCALAPPDATA\Obsidian\Obsidian.exe"
 $monosnapPath = "$env:LOCALAPPDATA\Monosnap\Monosnap.exe"
+
+# Profile 4 matches Node\node.ps1, Java\JavaCourseCWM.ps1, java-script\UltimateJavaScriptPart_1_Fundamentals.ps1, etc.
+$selectedProfile = "Profile 4"
+
+function Open-ChromeWithProfile {
+    param (
+        [string]$Profile,
+        [string[]]$Urls
+    )
+    $chromeExe = "C:\Program Files\Google\Chrome\Application\chrome.exe"
+    if (-not (Test-Path -LiteralPath $chromeExe)) {
+        Write-Warning "Chrome not found at $chromeExe"
+        return
+    }
+    $args = @("--profile-directory=`"$Profile`"") + $Urls
+    Start-Process $chromeExe -ArgumentList $args
+}
 
 function Open-ExplorerFolder {
     param([string]$Path)
@@ -89,6 +108,9 @@ if (Test-Path -LiteralPath $monosnapPath) {
 } else {
     Write-Host "Monosnap not found at $monosnapPath - update if installed elsewhere."
 }
+
+Open-ChromeWithProfile -Profile $selectedProfile -Urls @("https://claude.ai/new")
+Write-Host "Chrome: Claude new chat (profile: $selectedProfile)"
 
 Set-Location $originalLocation
 Write-Host ""

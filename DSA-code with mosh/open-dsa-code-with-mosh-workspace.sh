@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 # DSA (Code with Mosh): prompt Topic 1/2/3, open video + subtitles in Explorer (WSL) or file manager (Linux),
-# then Cursor (notes), Obsidian, Monosnap (Windows apps when under WSL).
+# then Cursor (notes), Obsidian, Monosnap, Chrome to https://claude.ai/new (same Profile 4 idea as
+# open-dsa-code-with-mosh-workspace.ps1 / JavaCourseCWM.ps1: only --profile-directory, no --user-data-dir).
+# Optional: CHROME_PROFILE (default Profile 4), same as Javascript-interview-questions-sudheerj-script/*.sh
 #
 # Usage:
 #   chmod +x open-dsa-code-with-mosh-workspace.sh
@@ -19,6 +21,8 @@ CURSOR_NOTES="${BASE}/Desktop/OfficeDataGDriveSync/Obsidean/Avadhut Notes Folder
 OBSIDIAN_WIN="${BASE}/AppData/Local/Obsidian/Obsidian.exe"
 MONOSNAP_WIN="${BASE}/AppData/Local/Monosnap/Monosnap.exe"
 CURSOR_WIN="${BASE}/AppData/Local/Programs/cursor/Cursor.exe"
+CHROME_WIN="${BASE}/Program Files/Google/Chrome/Application/chrome.exe"
+CHROME_WIN_X86="${BASE}/Program Files (x86)/Google/Chrome/Application/chrome.exe"
 EXPLORER_WIN="/mnt/c/Windows/explorer.exe"
 
 # Native Linux (optional): set these if your course/notes live under Linux paths
@@ -96,7 +100,32 @@ launch_monosnap() {
     "$MONOSNAP_WIN" &
     echo "Monosnap launched."
   else
-    echo "Monosnap not found at $MONOSNAP_WIN — install on Windows or ignore under native Linux." >&2
+    echo "Monosnap not found at $MONOSNAP_WIN - install on Windows or ignore under native Linux." >&2
+  fi
+}
+
+launch_chrome_claude_new() {
+  local profile="${CHROME_PROFILE:-Profile 4}"
+  local url="https://claude.ai/new"
+  local chrome_exe=""
+  if [[ -f "$CHROME_WIN" ]]; then
+    chrome_exe="$CHROME_WIN"
+  elif [[ -f "$CHROME_WIN_X86" ]]; then
+    chrome_exe="$CHROME_WIN_X86"
+  fi
+  if [[ -n "$chrome_exe" ]]; then
+    "$chrome_exe" --profile-directory="$profile" "$url" &
+    echo "Chrome: Claude new chat (profile: $profile)"
+    return 0
+  fi
+  if command -v google-chrome &>/dev/null; then
+    google-chrome --profile-directory="$profile" "$url" &
+    echo "Chrome (Linux): Claude new chat (profile: $profile)"
+  elif command -v chromium &>/dev/null; then
+    chromium --profile-directory="$profile" "$url" &
+    echo "Chromium: Claude new chat (profile: $profile)"
+  else
+    echo "Chrome not found at $CHROME_WIN / $CHROME_WIN_X86 (WSL) or google-chrome/chromium on PATH (Linux)." >&2
   fi
 }
 
@@ -153,6 +182,7 @@ run_wsl() {
   launch_cursor_notes "$CURSOR_NOTES"
   launch_obsidian
   launch_monosnap
+  launch_chrome_claude_new
 }
 
 run_native_linux() {
@@ -201,6 +231,7 @@ run_native_linux() {
   else
     echo "Monosnap is Windows-only in default setup; skipped on Linux." >&2
   fi
+  launch_chrome_claude_new
 }
 
 # Optional: ./open-dsa-code-with-mosh-workspace.sh 2
