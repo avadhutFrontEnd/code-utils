@@ -1,0 +1,4 @@
+.chrome-cdp-profile/
+__pycache__/
+*.pyc
+_backup_manifest.json
