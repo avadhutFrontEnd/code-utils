@@ -1,0 +1,3 @@
+# Playwright only — PDF backup uses Chrome print-to-PDF via CDP.
+# (No beautifulsoup4 / markdownify needed.)
+playwright>=1.49.0

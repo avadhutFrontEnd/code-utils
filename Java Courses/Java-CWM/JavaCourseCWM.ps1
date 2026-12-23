@@ -104,8 +104,8 @@ Start-Process "explorer.exe" -ArgumentList "`"$projectPath`""
 Write-Host "Explorer: project folder"
 # Write-Host "File Explorer opened for both course and project directories"
 
-# Open Java notes workspace in Cursor (same pattern as DSA open-dsa-code-with-mosh-workspace.ps1)
-$cursorJavaNotesPath = "C:\Users\Avadhut\Desktop\OfficeDataGDriveSync\Obsidean\Avadhut Notes FolderSync\Avadhut Notes Google Drive\1. Web Development\0. Java"
+# Open Java Code With Mosh notes in Cursor (nested under 0. Java; sibling of Java Code With Harry)
+$cursorJavaNotesPath = "C:\Users\Avadhut\Desktop\OfficeDataGDriveSync\Obsidean\Avadhut Notes FolderSync\Avadhut Notes Google Drive\1. Web Development\0. Java\Java Code With Mosh"
 $cursorExe = "$env:LOCALAPPDATA\Programs\cursor\Cursor.exe"
 if (-not (Test-Path -LiteralPath $cursorJavaNotesPath)) {
     Write-Warning "Cursor workspace path not found: $cursorJavaNotesPath"

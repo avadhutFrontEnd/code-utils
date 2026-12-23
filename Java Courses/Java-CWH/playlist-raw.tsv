@@ -1,0 +1,100 @@
+﻿001	ntLJmHOJ0ME	Introduction to Java + Installing Java JDK and IntelliJ IDEA for Java
+002	zIdg7hkqNE0	Basic Structure of a Java Program: Understanding our First Java Hello World Program
+003	X0zdAG7gfgs	Java Tutorial: Variables and Data Types in Java Programming
+004	b2VJmyarV3I	Java Tutorial: Literals in Java
+005	HRfmLqqvzUs	Java Tutorial: Getting User Input in Java
+006	C5me8SeuW9M	Java Programming Exercise 1: CBSE Board Percentage Calculator
+007	d9oF3MNzmuk	Java Tutorial: Chapter 1- Practice Set | Java Practice Problems With Solution
+008	pnn2VTSr1Ko	Java Tutorial: Operators, Types of Operators & Expressions in Java
+009	vh16INx13h4	Java Tutorial: Associativity of Operators in Java
+010	xGsUs3XQ0t0	Java Tutorial:  Data Type of Expressions & Increment/Decrement Operators
+011	HQxKktmOXQY	Java Tutorial: Exercise 1 - Solutions + Shoutouts
+012	WC7B7LffdkI	Java Tutorial: Chapter 2 - Practice Set (Java Practice Questions)
+013	tem1bKt2Osc	Java Tutorial: Introduction to Strings
+014	1SJK4Y4axXs	Java Tutorial: String Methods in Java
+015	MO3GfaHwHsw	Java Practice Questions on Strings: Practice Set on Java Strings (Must Solve!)
+016	YPK6NYMJt_A	Java Conditionals: If-else Statement in Java
+017	Y-c8gQV2Tuw	Java Tutorial: Relational and Logical Operators in Java
+018	hdOtQSuPBRY	Java Tutorial: Switch Case Statements in Java
+019	lGHzXsEoUkM	Java Tutorial: Practice Questions On Conditionals & Switch Case
+020	UClkmZOZhhs	Java Programming Exercise 2: Rock, Paper Scissors Game in Java
+021	GE5C_So1y00	Java Tutorial: While Loops in Java
+022	XFyNiI6ozO0	Java Tutorial: The do-while loop in Java
+023	XHgC6Md8L9o	Java Tutorial: The for Loop in Java
+024	HguqMkdIkcs	Java Tutorial: break and continue in Java
+025	zY87HRloM18	Java tutorial: Practice Questions on Loops
+026	qMePCtjeqB4	Java Tutorial: Introduction to Arrays
+027	-AJGE_8htCI	Java Tutorial: For Each Loop in Java
+028	CfqjAKN-AwI	Java Tutorial: Multidimensional Arrays in Java
+029	XDlxr2wYNfU	Java Tutorial: Practice Questions on Arrays in Java
+030	1etC1g0HNBg	How to Make IntelliJ IDEA look Amazing!
+031	t6e5AyYWLFw	Java Tutorial: Methods in Java
+032	pFaB68naMiU	Java Tutorial: Method Overloading in Java
+033	PpRpiMReGXY	Java Tutorial: Variable Arguments (VarArgs) in Java
+034	QLbG77JngYc	Java Tutorial: Recursion in Java
+035	VXR3HKRg51w	Java Tutorial: Practice Questions on Java Methods
+036	5OrZpBbGKgc	Java Tutorial: Introduction to Object Oriented Programming
+037	HHWPcyFmw2o	Java Tutorial: Basic Terminologies in Object Oriented Programming
+038	0HIR0rzj8pQ	Java Tutorial: Creating Our Own Java Class
+039	wQZCbojRawg	Java Tutorial: Basic Questions on Object Oriented Programming
+040	25zw-ljLLw0	Java Tutorial: Access modifiers, getters & setters in Java
+041	5XF_POby0Q0	Java Tutorial: Exercise 2 - Solution and Shoutouts
+042	Fxj4n8En8lw	Java Tutorial: Constructors in Java
+043	2heXAHrmmsk	Java Exercise 3: Guess the Number (OOPs Edition)
+044	N3Xu1rO6feY	Java Tutorial: Exercise on Access Modifiers and Constructors
+045	XSuybcFfLx4	Inheritance in Java
+046	-b-_NNlCcng	Constructors in Inheritance in Java
+047	R1SXNJElXHo	this and super keyword in Java
+048	DSZI90Db24I	Method Overriding in Java
+049	qbXNFOuD9k4	Dynamic Method Dispatch in Java
+050	rfKz08bClBA	Java Tutorial: Exercise 3 - Solutions & Shoutouts
+051	iOaDMWkmc3Q	Java Tutorial: Exercise 4 - Online Library
+052	dm_bclqGhuc	Java Tutorial: Exercise & Practice Questions on Inheritance
+053	vqV22AszAdw	Java Tutorial: Abstract Class & Abstract Methods
+054	VYhmL038G1I	Java Tutorial: Introduction to Interfaces
+055	qZEFslUVfx0	Java Tutorial: Abstract Classes Vs Interfaces
+056	HnaVobvfSyc	Why multiple inheritance is not supported in java?
+057	D4TYED_gKTE	Java Interfaces Example & Default Methods
+058	F_CrLyz5xW4	Inheritance in Interfaces
+059	08u8RlXca2I	Java Tutorial: Polymorphism in Interfaces
+060	-1ibsVnP64Q	Java Practice Questions on Abstract Classes & Interfaces
+061	VysxZDROr64	Java Exercise 4: Solution & Shoutouts!
+062	jtXJP_BqXes	Interpreted vs Compiled Languages!
+063	luxOkCvJBcQ	Is Java interpreted or compiled?
+064	k7TwStbkK70	Packages in Java
+065	av816KIz8nM	Java Tutorial: Creating Packages in Java
+066	vgg9T4_0CNA	Access Modifiers in Java
+067	MvmZgflfT8M	Practice Set on Java Package & Access Modifiers
+068	QjwtW7GHjcY	Java Exercise 5: Creating a Custom Package
+069	YDH7f9dTXAs	Multithreading in Java
+070	b_h4-_j6JmY	Creating a Thread by Extending Thread class
+071	7wpFNKnCpiQ	Creating a Java Thread Using Runnable Interface
+072	9O9tTS6LseI	Java Thread Life Cycle
+073	DAHHFj39RRY	Constructors from Thread class in Java
+074	0s46eRixwnk	Java Thread Priorities
+075	rVDWb0stlfQ	Java Thread Methods
+076	AKuu92ELIrE	Java Tutorial: Practice Questions on Thread
+077	O5mEqyUzRVA	Exercise 5: Solution & Shoutouts!
+078	ZovnoASlIaE	Errors & Exception in Java
+079	gtszMcGWW10	Syntax Errors, Runtime Errors & Logical Errors in Java (Demo)
+080	bMhDwdT5AHw	Try Catch Block in Java
+081	UXvMSMnYAzE	Handling Specific Exceptions in Java
+082	To6tsfRADL4	Nested Try-Catch in Java
+083	UZIIY5CK0TM	The Exception class in Java
+084	sOcZgWyoQuk	Throw vs Throws in Java
+085	a0TkfbAGuKw	Finally Block in Java & Why is it needed!
+086	iH9Hkh9C-YM	Practice Set on Errors & Exceptions
+087	93CDUtPjCPk	Java Exercise 6: Custom Calculator | Java Practice Question
+088	s8yrPZlvNP0	Java Collections Framework
+089	M5DlD4VMNO8	Collections Hierarchy in Java
+090	3HO65WF1sPY	How to View Java Documentation (Correct Way)
+091	hxUGjnVaPgE	ArrayList in Java: Demo & Methods
+092	eAyUSV164Ro	LinkedList in Java: Demo & Methods
+093	07HKJO4B96M	ArrayDeque in Java
+094	JVdMD3r7dSs	Hashing in Java
+095	tqC_U2Y7rr4	HashSet in Java
+096	PCJRuBQa4Pk	Date and Time in Java
+097	AykO23IwSLw	The Date Class in Java
+098	5v2XK-HIRnc	Calendar Class in Java
+099	2a6zZBrT92o	GregorianCalendar class & TimeZone in java
+100	LfxKvn2Ri4E	java.time API - Classes & Methods

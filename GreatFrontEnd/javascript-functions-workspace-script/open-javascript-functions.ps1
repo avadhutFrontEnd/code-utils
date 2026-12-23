@@ -1,5 +1,6 @@
 # Opens GreatFrontend JavaScript Functions practice workflow:
-# - Chrome: greatfrontend.com javascript-functions (Anish / Anish Rane = Profile 14)
+# - Chrome: javascript-functions list, plus the interview playbook in a second tab
+#   (Anish / Anish Rane = Profile 14)
 # - Cursor: JavaScript notes folder
 # - Obsidian
 #
@@ -13,6 +14,8 @@ $javascriptNotesWorkspace =
 
 $greatFrontendUrl =
     "https://www.greatfrontend.com/questions/formats/javascript-functions"
+$playbookUrl =
+    "https://www.greatfrontend.com/front-end-interview-playbook/javascript"
 
 # Anish / Anish Rane (anishrane178@gmail.com)
 $selectedProfile = "Profile 14"
@@ -125,8 +128,9 @@ function Open-ChromeWithProfile {
     Start-Process $chromeExe -ArgumentList $chromeArgs
 }
 
-Open-ChromeWithProfile -ProfileName $selectedProfile -Urls @($greatFrontendUrl)
+Open-ChromeWithProfile -ProfileName $selectedProfile -Urls @($greatFrontendUrl, $playbookUrl)
 Write-Host "Chrome: $greatFrontendUrl (profile: $selectedProfile = Anish / Anish Rane)"
+Write-Host "Chrome tab: $playbookUrl"
 
 Set-Location $originalLocation
 Write-Host "Done. PowerShell cwd: $originalLocation"

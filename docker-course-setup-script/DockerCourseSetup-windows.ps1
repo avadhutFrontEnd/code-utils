@@ -8,31 +8,16 @@ function Open-ChromeWithProfile {
         [string[]]$Urls
     )
     $chromeExe = "C:\Program Files\Google\Chrome\Application\chrome.exe"
+    if (-not (Test-Path -LiteralPath $chromeExe)) {
+        Write-Warning "Chrome not found at $chromeExe"
+        return
+    }
     $args = @("--profile-directory=`"$Profile`"") + $Urls
     Start-Process $chromeExe -ArgumentList $args
 }
 
-# Path to Chrome user data directory
-$userDataDir = "C:\Users\$env:USERNAME\AppData\Local\Google\Chrome\User Data"
-
-# Get all profile directories (except 'System Profile')
-$profiles = Get-ChildItem -Directory -Path $userDataDir | Where-Object { $_.Name -ne "System Profile" }
-
-# Display profiles and ask user to choose one
-Write-Host "Select the profile you want to open:"
-for ($i = 0; $i -lt $profiles.Count; $i++) {
-    Write-Host "$($i + 1): $($profiles[$i].Name)"
-}
-
-$profileNumber = Read-Host "Enter the number of the profile"
-$profileIndex = [int]$profileNumber - 1
-
-if ($profileIndex -lt 0 -or $profileIndex -ge $profiles.Count) {
-    Write-Host "Invalid selection. Exiting script."
-    exit
-}
-
-$selectedProfile = $profiles[$profileIndex].Name
+# Same Chrome profile as the Spring Boot course scripts
+$selectedProfile = "Profile 4"
 
 # URLs to open (adjust or add more URLs as needed)
 $urls = @(

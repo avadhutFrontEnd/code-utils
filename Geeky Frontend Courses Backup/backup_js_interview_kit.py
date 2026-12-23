@@ -332,35 +332,29 @@ def learn_more_to_markdown(learn_el: Tag | None, page_url: str) -> str:
 
 
 def find_next_href(page, current_url: str) -> str | None:
-    """Locate the bottom Next lesson link."""
-    # Try Playwright locators first
-    candidates = [
-        page.get_by_role("link", name=re.compile(r"^\s*Next\b", re.I)),
-        page.locator("a").filter(has_text=re.compile(r"^\s*Next(\s|$)", re.I)),
-        page.locator("a[aria-label*='Next' i]"),
-    ]
-    for loc in candidates:
-        try:
-            if loc.count() == 0:
-                continue
-            # Prefer the last match (bottom of page)
-            el = loc.nth(loc.count() - 1)
-            href = el.get_attribute("href")
-            if href:
-                url = abs_url(current_url, href)
-                if url and url.rstrip("/") != current_url.rstrip("/"):
-                    return url
-        except Exception:
-            continue
+    """Bottom Next lesson link on geekyfrontend.in only.
 
-    # DOM fallback
+    Titles like "Next.js 14 ..." are YouTube/Learn More links, not the pager.
+    """
     href = page.evaluate(
         """() => {
-          const links = [...document.querySelectorAll('a[href]')];
+          const allowed = new Set(["next", "next topic", "next lesson", "next page"]);
+          const links = [...document.querySelectorAll("a[href]")];
           const nexts = links.filter(a => {
-            const t = (a.textContent || '').trim().toLowerCase();
-            const aria = (a.getAttribute('aria-label') || '').toLowerCase();
-            return t === 'next' || t.startsWith('next ') || aria.includes('next');
+            const lines = (a.innerText || a.textContent || "")
+              .split(/\\n/)
+              .map(s => s.trim().toLowerCase().replace(/\\s+/g, " "))
+              .filter(Boolean);
+            const first = lines[0] || "";
+            const aria = (a.getAttribute("aria-label") || "")
+              .trim().toLowerCase().replace(/\\s+/g, " ");
+            const labelOk = allowed.has(first) || allowed.has(aria)
+              || first.startsWith("next topic") || first.startsWith("next lesson")
+              || first.startsWith("next page");
+            if (!labelOk) return false;
+            let u;
+            try { u = new URL(a.href); } catch (e) { return false; }
+            return u.hostname.endsWith("geekyfrontend.in") && u.pathname.includes("/learn/");
           });
           if (!nexts.length) return null;
           return nexts[nexts.length - 1].href;

@@ -1,167 +1,137 @@
-﻿# ðŸ’¾ Storage Analysis Report
-**Generated on:** 2026-01-12 18:34:27
+﻿# Storage Analysis Report (Fast Prioritized)
+**Generated on:** 2026-11-20 20:08:23
 **Computer:** LAPTOP-7VDFNRAK
+**Mode:** Fast — prior report hotspots first; skipped full Users/Windows/file-type scans
 
 ---
 
-## ðŸ“Š Disk Overview
+## Disk Overview
 
 ### Drive C:
 - **Total Size:** 474.72 GB
-- **Used Space:** 416.16 GB (87.7%)
-- **Free Space:** 58.55 GB
-- **Status:** âš ï¸ Warning
+- **Used Space:** 431.32 GB (90.9%)
+- **Free Space:** 43.4 GB
+- **Status:** Critical
 
 ### Drive G:
 - **Total Size:** 15 GB
-- **Used Space:** 5.69 GB (37.9%)
-- **Free Space:** 9.31 GB
-- **Status:** âœ… Good
+- **Used Space:** 8.56 GB (57.1%)
+- **Free Space:** 6.44 GB
+- **Status:** Good
 
 ### Drive H:
-- **Total Size:** 474.72 GB
-- **Used Space:** 419.09 GB (88.3%)
-- **Free Space:** 55.62 GB
-- **Status:** âš ï¸ Warning
+- **Total Size:** 15 GB
+- **Used Space:** 8.63 GB (57.5%)
+- **Free Space:** 6.37 GB
+- **Status:** Good
 
 ---
 
-## ðŸ“ Top 20 Largest Folders in C:\
+## Priority paths (from previous report)
 
-| # | Folder Path | Size (GB) | File Count |
-|---|------------|-----------|------------|
-| 1 | `C:\Users` | 233.76 | 1814591 |
-| 2 | `C:\Windows` | 27.9 | 149335 |
-| 3 | `C:\Program Files` | 24.12 | 103478 |
-| 4 | `C:\Program Files (x86)` | 3.48 | 3469 |
-| 5 | `C:\Drivers` | 1.62 | 1081 |
-| 6 | `C:\Python312` | 1.49 | 26935 |
-| 7 | `C:\data` | 0.3 | 55 |
-| 8 | `C:\Python313` | 0.14 | 5233 |
-| 9 | `C:\tools` | 0.01 | 35 |
-| 10 | `C:\docker-data` | 0 | 3 |
-| 11 | `C:\inetpub` | 0 | 0 |
-| 12 | `C:\nvm4w` | 0 | 0 |
-| 13 | `C:\PerfLogs` | 0 | 0 |
-
----
-
-## ðŸ“¦ Common Space Consumers
-
-### Windows Folders
-- **C:\Windows\Temp:** 0 GB
-- **C:\Windows\SoftwareDistribution:** 0.05 GB
-- **C:\Windows\Installer:** 1.7 GB
-- **C:\Windows\Logs:** 0.08 GB
-
-### User Folders
-- **C:\Users\Avadhut\Downloads:** 17.6 GB (10466 files)
-- **C:\Users\Avadhut\Documents:** 5.87 GB (5283 files)
-- **C:\Users\Avadhut\Pictures:** 0.1 GB (293 files)
-- **C:\Users\Avadhut\Videos:** 0 GB (1 files)
-- **C:\Users\Avadhut\Desktop:** 195.34 GB (1728574 files)
-- **C:\Users\Avadhut\AppData\Local\Temp:** 4.6 GB (1830 files)
+| # | Path | Size (GB) |
+|---|------|-----------|
+| 1 | `C:\Users\Avadhut\Downloads` | 3.11 |
+| 2 | `C:\Users\Avadhut\Documents` | 0 |
+| 3 | `C:\Users\Avadhut\Pictures` | 0.11 |
+| 4 | `C:\Users\Avadhut\Videos` | 0.18 |
+| 5 | `C:\Users\Avadhut\AppData\Local\Temp` | 2.21 |
+| 6 | `C:\Users\Avadhut\AppData\Local\Google\Chrome\User Data\Default\Cache` | 0.47 |
+| 7 | `C:\Users\Avadhut\AppData\Local\Microsoft\Edge\User Data\Default\Cache` | 0.33 |
+| 8 | `C:\Windows\Installer` | 1.77 |
+| 9 | `C:\Windows\SoftwareDistribution` | 0.06 |
+| 10 | `C:\Windows\Temp` | 0 |
+| 11 | `C:\Python312` | 1.49 |
+| 12 | `C:\Python313` | 0.14 |
+| 13 | `C:\Drivers` | 1.62 |
+| 14 | `C:\data` | 0.3 |
+| 15 | `C:\tools` | 0.01 |
+| 16 | `C:\docker-data` | 0 |
 
 ---
 
-## ðŸ—‘ï¸ Temporary Files & Cache
+## Desktop breakdown (was ~195 GB — top-level only)
 
-- **Browser Cache (Chrome):** 0.45 GB
-- **Recycle Bin:** 0 GB
-- **User Temp:** 4.6 GB
-- **Windows Temp:** 0 GB
-- **Browser Cache (Edge):** 0.39 GB
+| # | Name | Size (GB) |
+|---|------|-----------|
+**Desktop total (sum of children):** 190.72 GB
 
----
-
-## ðŸŽ® Programs & Applications
-
-### Top 10 Largest Programs
-
-| # | Program Name | Size (MB) |
-|---|-------------|-----------|
-| 1 | Docker Desktop | 2821.18 |
-| 2 | MongoDB 7.0.0 2008R2Plus SSL (64 bit) | 1642.38 |
-| 3 | McAfee® | 1116.36 |
-| 4 | MySQL Workbench 8.0 CE | 1115.21 |
-| 5 | Cursor | 734.55 |
-| 6 | MySQL Server 8.0 | 547.94 |
-| 7 | Windows Subsystem for Linux | 460.13 |
-| 8 | Java(TM) SE Development Kit 24.0.1 (64-bit) | 386.13 |
-| 9 | Mozilla Firefox (x64 en-US) | 322.39 |
-| 10 | Cloudflare WARP | 320.17 |
-
----
-
-## ðŸ’¡ Cleanup Recommendations
-
-### Safe to Delete:
-1. âœ… **Temp Files** - C:\Windows\Temp and $env:TEMP
-2. âœ… **Browser Cache** - Clear from browser settings
-3. âœ… **Recycle Bin** - Empty it
-4. âœ… **Windows Update Cache** - Use Disk Cleanup tool
-5. âœ… **Downloads Folder** - Review and delete old files
-
-### Requires Caution:
-1. âš ï¸ **Program Files** - Only uninstall unused applications
-2. âš ï¸ **Windows.old** - Old Windows installation (safe after 30 days)
-3. âš ï¸ **AppData** - Some app data can be removed
-
-### Commands to Clean:
-```powershell
-# Clear Windows Temp
-Remove-Item -Path "C:\Windows\Temp\*" -Recurse -Force -ErrorAction SilentlyContinue
-
-# Clear User Temp
-Remove-Item -Path "C:\Users\Avadhut\AppData\Local\Temp\*" -Recurse -Force -ErrorAction SilentlyContinue
-
-# Run Disk Cleanup
-cleanmgr /sageset:1
-cleanmgr /sagerun:1
-```
+| 1 | `Courses` | 150.07 |
+| 2 | `OfficeDataGDriveSync` | 8.45 |
+| 3 | `React folder` | 5.22 |
+| 4 | `Redmi Note 9` | 5.16 |
+| 5 | `mattermost_backup` | 3.62 |
+| 6 | `share` | 3.02 |
+| 7 | `css` | 3.01 |
+| 8 | `Chintan Web Site` | 2.8 |
+| 9 | `js` | 1.89 |
+| 10 | `Redux` | 1.86 |
+| 11 | `whisper_setup` | 1.37 |
+| 12 | `ts` | 1.24 |
+| 13 | `CamScanner` | 0.92 |
+| 14 | `Notes` | 0.52 |
+| 15 | `syntax` | 0.43 |
+| 16 | `db` | 0.3 |
+| 17 | `DSA` | 0.26 |
+| 18 | `Trash Bin 🗑️` | 0.11 |
+| 19 | `fresh-project` | 0.08 |
+| 20 | `movie` | 0.08 |
+| 21 | `cyz` | 0.07 |
+| 22 | `OneDriveSetup.exe` | 0.07 |
+| 23 | `project` | 0.04 |
+| 24 | `CWH-Java-Transcripts` | 0.03 |
+| 25 | `whisper_output` | 0.02 |
+| 26 | `Unit 4 _ Browsing the Filesystem .docx` | 0.01 |
+| 27 | `lighthouse_project` | 0.01 |
+| 28 | `Old Firefox Data` | 0.01 |
+| 29 | `Dave grey tailwind` | 0.01 |
+| 30 | `Unit - 3 _ Running Commands and Getting Help.docx` | 0.01 |
 
 ---
 
-## ðŸ“ˆ File Type Distribution (C:\Users)
+## AppData\Local top folders
 
-| Extension | File Count | Total Size (GB) |
-|-----------|------------|----------------|
-| *.mp4 | 1882 | 113.79 |
-| *.zip | 306 | 29.37 |
-| *.rar | 6 | 17.47 |
-| *.js | 932914 | 7.15 |
-| *.jpg | 13212 | 6.17 |
-| *.mkv | 3 | 5.49 |
-| No Extension | 71892 | 5.47 |
-| *.exe | 311 | 5.4 |
-| *.tmp | 2 | 3.83 |
-| *.gz | 83 | 3.8 |
-| *.img | 5 | 2.87 |
-| *.whl | 43 | 2.74 |
-| *.qcow2 | 4 | 2.54 |
-| *.png | 24619 | 2.42 |
-| *.jar | 1664 | 2.26 |
-
----
-
-## ðŸ”§ Additional Tools
-
-### Built-in Windows Tools:
-1. **Disk Cleanup**: Run cleanmgr
-2. **Storage Sense**: Settings â†’ System â†’ Storage
-3. **Uninstall Programs**: Control Panel â†’ Programs and Features
-
-### PowerShell Commands:
-```powershell
-# Find large files (>1GB) in C:\
-Get-ChildItem -Path "C:\" -Recurse -File -ErrorAction SilentlyContinue | 
-    Where-Object { .Length -gt 1GB } | 
-    Sort-Object Length -Descending | 
-    Select-Object FullName, @{N="Size(GB)";E={[math]::Round(.Length/1GB,2)}}
-```
+| # | Name | Size (GB) |
+|---|------|-----------|
+| 1 | `Google` | 14.45 |
+| 2 | `Android` | 9.62 |
+| 3 | `Docker` | 8.68 |
+| 4 | `deno` | 1.18 |
+| 5 | `Figma` | 0.84 |
+| 6 | `BraveSoftware` | 0.62 |
+| 7 | `dotslash` | 0.45 |
+| 8 | `descript-updater` | 0.4 |
+| 9 | `GitKrakenCLI` | 0.23 |
+| 10 | `JetBrains` | 0.2 |
+| 11 | `CrashDumps` | 0.08 |
+| 12 | `glasswire` | 0.08 |
+| 13 | `AMD` | 0.06 |
+| 14 | `Lenovo` | 0.03 |
+| 15 | `Cache` | 0.03 |
 
 ---
 
-**âš ï¸ Important:** Always review files before deletion. Create backups of important data.
+## Top installed programs (registry estimate)
 
-**Generated by Storage Analyzer Script**
+| # | Program | Size (MB) |
+|---|---------|-----------|
+| 1 | Microsoft Edge | 2850.73 |
+| 2 | Docker Desktop | 2821.18 |
+| 3 | Microsoft Edge WebView2 Runtime | 2135.25 |
+| 4 | MongoDB 7.0.0 2008R2Plus SSL (64 bit) | 1642.38 |
+| 5 | Cursor | 1365.57 |
+| 6 | MySQL Workbench 8.0 CE | 1115.21 |
+| 7 | Brave | 557.46 |
+| 8 | MySQL Server 8.0 | 547.94 |
+| 9 | Google Chrome | 512.05 |
+| 10 | Windows Subsystem for Linux | 460.13 |
+
+---
+
+## What was skipped for speed
+- Full recursive scan of `C:\Users`, `C:\Windows`, `C:\Program Files`
+- Full file-type distribution across all Users
+- Previous report already showed those aggregates (Users ~234 GB, Windows ~28 GB, Program Files ~24 GB)
+
+**Elapsed:** 00:02:11.6273129
+**Generated by:** storage_analyzer_fast.ps1

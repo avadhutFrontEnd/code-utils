@@ -1,0 +1,262 @@
+[
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/jdk-jre-jvm",
+    "title": "JDK, JRE and JVM"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/how-java-runs",
+    "title": "How Java Runs: Compilation, Bytecode and the JIT"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/primitives-vs-references",
+    "title": "Primitives vs References"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/stack-vs-heap",
+    "title": "Stack vs Heap: How Java Organises Memory"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/pass-by-value",
+    "title": "Pass-by-Value: Java's Most Misunderstood Rule"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/classes-objects-constructors",
+    "title": "Classes, Objects and Constructors"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/inheritance-and-overriding",
+    "title": "Inheritance, Overriding and Polymorphism"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/abstract-class-vs-interface",
+    "title": "Abstract Classes vs Interfaces"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/encapsulation-access-modifiers",
+    "title": "Encapsulation and Access Modifiers"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/equals-and-hashcode",
+    "title": "equals() and hashCode(): The Contract"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/static-final-initialization-order",
+    "title": "static, final and Initialisation Order"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/why-string-is-immutable",
+    "title": "Why String Is Immutable"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/string-pool-and-interning",
+    "title": "The String Pool and intern()"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/stringbuilder-vs-stringbuffer",
+    "title": "String vs StringBuilder vs StringBuffer"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/wrappers-and-integer-cache",
+    "title": "Wrapper Classes, Autoboxing and the Integer Cache"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/collection-hierarchy",
+    "title": "The Collection Hierarchy"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/arraylist-vs-linkedlist",
+    "title": "ArrayList vs LinkedList"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/hashmap-internals",
+    "title": "HashMap Internals"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/linkedhashmap-and-treemap",
+    "title": "LinkedHashMap and TreeMap"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/sets-and-uniqueness",
+    "title": "Sets: HashSet, LinkedHashSet and TreeSet"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/concurrent-collections",
+    "title": "ConcurrentHashMap and Concurrent Collections"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/fail-fast-vs-fail-safe",
+    "title": "Fail-Fast vs Weakly Consistent Iterators"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/generics-and-type-erasure",
+    "title": "Generics and Type Erasure"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/wildcards-and-pecs",
+    "title": "Bounded Types and Wildcards (PECS)"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/comparable-vs-comparator",
+    "title": "Comparable vs Comparator"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/throwable-hierarchy",
+    "title": "The Throwable Hierarchy"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/checked-vs-unchecked",
+    "title": "Checked vs Unchecked Exceptions"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/finally-and-control-flow",
+    "title": "try, catch, finally and Control Flow"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/try-with-resources",
+    "title": "try-with-resources and Suppressed Exceptions"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/custom-exceptions",
+    "title": "Designing Custom Exceptions"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/lambdas-and-functional-interfaces",
+    "title": "Lambdas and Functional Interfaces"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/streams-and-laziness",
+    "title": "Streams: Laziness and the Pipeline"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/collectors-and-grouping",
+    "title": "Collectors, groupingBy and Reduction"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/parallel-streams",
+    "title": "Parallel Streams: When They Help and When They Hurt"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/optional",
+    "title": "Optional Done Right"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/thread-lifecycle",
+    "title": "Threads: Creation and Lifecycle"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/synchronized-and-races",
+    "title": "Race Conditions and synchronized"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/volatile-and-jmm",
+    "title": "volatile and the Java Memory Model"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/locks-and-conditions",
+    "title": "Locks: ReentrantLock, ReadWriteLock and Conditions"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/deadlock-and-liveness",
+    "title": "Deadlock, Livelock and Starvation"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/executors-and-thread-pools",
+    "title": "Executors and Thread Pools"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/completablefuture",
+    "title": "CompletableFuture and Asynchronous Composition"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/atomics-and-cas",
+    "title": "Atomics, CAS and Lock-Free Concurrency"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/classloading",
+    "title": "Class Loading and the Delegation Model"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/jvm-memory-areas",
+    "title": "JVM Memory Areas"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/garbage-collection",
+    "title": "Garbage Collection"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/jvm-troubleshooting",
+    "title": "Diagnosing Memory and Performance Problems"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/var-and-text-blocks",
+    "title": "var, Text Blocks and Small Language Wins"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/records-and-sealed-types",
+    "title": "Records and Sealed Types"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/pattern-matching",
+    "title": "Pattern Matching and Switch Expressions"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/virtual-threads",
+    "title": "Virtual Threads and Structured Concurrency"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/ioc-and-dependency-injection",
+    "title": "IoC and Dependency Injection"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/bean-lifecycle-and-scopes",
+    "title": "Bean Lifecycle, Scopes and Proxies"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/spring-boot-autoconfiguration",
+    "title": "Spring Boot Auto-Configuration"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/spring-mvc-request-flow",
+    "title": "Spring MVC: The Request Flow"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/jpa-entities-and-repositories",
+    "title": "Entities, Mapping and Repositories"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/persistence-context",
+    "title": "The Persistence Context and Entity States"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/lazy-loading-and-n-plus-one",
+    "title": "Lazy Loading and the N+1 Problem"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/transactional",
+    "title": "@Transactional: Propagation, Isolation and Traps"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/rest-api-design",
+    "title": "REST API Design in Spring"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/spring-security-and-jwt",
+    "title": "Spring Security and JWT"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/testing-junit-mockito",
+    "title": "Testing: JUnit 5, Mockito and Spring Slices"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/solid-in-java",
+    "title": "SOLID in Practice"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/design-patterns",
+    "title": "Design Patterns That Still Earn Their Keep"
+  },
+  {
+    "url": "https://www.geekyfrontend.in/learn/java-interview-kit/lld-walkthrough",
+    "title": "Low-Level Design: Working Through a Problem"
+  }
+]

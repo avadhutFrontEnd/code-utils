@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "jdk-jre-jvm",
+    "text": "JDK, JRE and JVM",
+    "href": "https://www.geekyfrontend.in/learn/java-interview-kit/jdk-jre-jvm"
+  },
+  {
+    "slug": "how-java-runs",
+    "text": "How Java Runs: Compilation, Bytecode and the JIT",
+    "href": "https://www.geekyfrontend.in/learn/java-interview-kit/how-java-runs"
+  },
+  {
+    "slug": "primitives-vs-references",
+    "text": "Primitives vs References",
+    "href": "https://www.geekyfrontend.in/learn/java-interview-kit/primitives-vs-references"
+  },
+  {
+    "slug": "stack-vs-heap",
+    "text": "Stack vs Heap: How Java Organises Memory",
+    "href": "https://www.geekyfrontend.in/learn/java-interview-kit/stack-vs-heap"
+  },
+  {
+    "slug": "pass-by-value",
+    "text": "Pass-by-Value: Java's Most Misunderstood Rule",
+    "href": "https://www.geekyfrontend.in/learn/java-interview-kit/pass-by-value"
+  },
+  {
+    "slug": "solid-in-java",
+    "text": "SOLID in Practice",
+    "href": "https://www.geekyfrontend.in/learn/java-interview-kit/solid-in-java"
+  },
+  {
+    "slug": "design-patterns",
+    "text": "Design Patterns That Still Earn Their Keep",
+    "href": "https://www.geekyfrontend.in/learn/java-interview-kit/design-patterns"
+  },
+  {
+    "slug": "lld-walkthrough",
+    "text": "Low-Level Design: Working Through a Problem",
+    "href": "https://www.geekyfrontend.in/learn/java-interview-kit/lld-walkthrough"
+  }
+]
